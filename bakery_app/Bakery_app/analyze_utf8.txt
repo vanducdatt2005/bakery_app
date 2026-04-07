@@ -1,0 +1,25 @@
+﻿Analyzing Bakery_app...                                         
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_discount_screen.dart:48:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_product_screen.dart:108:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\admin\admin_product_screen.dart:248:25 - deprecated_member_use
+warning - Unused import: 'package:qr_flutter/qr_flutter.dart' - lib\screens\checkout_screen.dart:3:8 - unused_import
+warning - Unused import: '../data/order_data.dart' - lib\screens\checkout_screen.dart:4:8 - unused_import
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\checkout_screen.dart:247:17 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\checkout_screen.dart:248:17 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\checkout_screen.dart:256:17 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\checkout_screen.dart:257:17 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\checkout_screen.dart:273:44 - deprecated_member_use
+  error - The named parameter 'email' isn't defined - lib\screens\edit_profile_screen.dart:34:7 - undefined_named_parameter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:24:38 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:30:20 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:32:20 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:47:38 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:52:18 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\favorite_screen.dart:54:18 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\product_detail_screen.dart:25:38 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\product_detail_screen.dart:30:18 - undefined_getter
+  error - The getter 'cartItems' isn't defined for the type 'HomeScreen' - lib\screens\product_detail_screen.dart:32:18 - undefined_getter
+   info - Statements in an if should be enclosed in a block - lib\screens\register_screen.dart:95:21 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\register_screen.dart:138:21 - curly_braces_in_flow_control_structures
+
